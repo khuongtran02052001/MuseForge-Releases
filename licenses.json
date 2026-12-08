@@ -1,0 +1,11 @@
+{
+  "enforce": true,
+  "note": "MuseForge Studio HWID License Whitelist — Admin adds client Machine Keys (MF-XXXX-XXXX-XXXX-XXXX) here to authorize app usage and 1-click updates.",
+  "keys": {
+    "MF-06C3-3A8E-58AB-C4D6": {
+      "owner": "Admin PC",
+      "active": true,
+      "expires": "2099-12-31"
+    }
+  }
+}
