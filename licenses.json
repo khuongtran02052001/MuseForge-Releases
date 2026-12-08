@@ -6,6 +6,11 @@
       "owner": "Admin PC",
       "active": true,
       "expires": "2099-12-31"
+    },
+    "MF-26CB-F90F-AAE7-61CB": {
+      "owner": "Admin Mac",
+      "active": true,
+      "expires": "2099-12-31"
     }
   }
 }
